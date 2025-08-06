@@ -1,5 +1,7 @@
 📷⚡ SpeedSight: Smart Glass Trigger for Speed Camera Detection
 
+![](https://ridesounds.com/wp-content/uploads/2025/07/1000013646-1024x1024.jpg)
+
 SpeedSight is an open-source project that detects nearby speed cameras using GPS and triggers electrochromic smart glass to alert or shield the driver. Designed for use with Raspberry Pi, GPS modules, and PDLC smart film.
 
 
