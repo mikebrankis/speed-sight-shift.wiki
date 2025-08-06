@@ -152,7 +152,7 @@ MIT License — use, modify, and redistribute freely. Stay legal and ethical.
 
 🧠 Attribution
 
-Project by [Your Name]
+Project by mikebrankis 
 Inspired by road safety, automation, and cyberpunk driving interfaces.
 
 
