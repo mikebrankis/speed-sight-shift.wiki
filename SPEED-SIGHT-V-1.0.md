@@ -1,4 +1,4 @@
-📷⚡ SpeedSight: Smart Glass Trigger for Speed Camera Detection
+# # SpeedSight: Smart Glass Trigger for Speed Camera Detection
 
 ![](https://ridesounds.com/wp-content/uploads/2025/07/1000013646-1024x1024.jpg)
 
