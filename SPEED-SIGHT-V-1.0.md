@@ -153,10 +153,5 @@ MIT License — use, modify, and redistribute freely. Stay legal and ethical.
 🧠 Attribution
 
 Project by mikebrankis 
-Inspired by road safety, automation, and cyberpunk driving interfaces.
-
-
----
-
-Would you like a logo, UI concept, or mobile app version added to this page?
+Inspired by road safety, automation, and cyberpunk driving 
 
